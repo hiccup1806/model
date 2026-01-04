@@ -1,0 +1,44 @@
+{
+  "symbol": "Gold (XAUUSD)",
+  "timestamp": "2026-01-04T18:50:53.361113",
+  "ema_strategy": {
+    "total_trades": 19,
+    "winning_trades": 4,
+    "losing_trades": 15,
+    "win_rate": 21.052631578947366,
+    "avg_return_pct": 2.3051101802534757,
+    "avg_win_pct": 18.321352327281346,
+    "avg_loss_pct": -1.9658877256206229,
+    "profit_factor": 2.35911400893753,
+    "sharpe_ratio": 1.1023217612167555,
+    "max_drawdown_pct": 18.404403927598665,
+    "total_return_pct": 44.007989782802454,
+    "final_equity": 14400.798978280245
+  },
+  "random_walk_benchmark": {
+    "mean_return_pct": 119.96237680076042,
+    "std_return_pct": 57.16365591676803,
+    "median_final_equity": 21042.227334042007,
+    "p5_final_equity": 14269.15358443395,
+    "p95_final_equity": 32711.418650352036
+  },
+  "black_scholes_strategy": {
+    "total_trades": 48,
+    "winning_trades": 2,
+    "losing_trades": 46,
+    "win_rate": 4.166666666666666,
+    "avg_return_pct": -62.24706100118076,
+    "avg_win_pct": 6.543271410849745,
+    "avg_loss_pct": -65.23794501909514,
+    "profit_factor": 0.004412198966167335,
+    "sharpe_ratio": -4.0608478300995134,
+    "max_drawdown_pct": 21.031504462901,
+    "total_return_pct": -21.031504462901,
+    "final_equity": 7896.8495537099
+  },
+  "comparison": {
+    "ema_vs_bs_return": 65.03949424570345,
+    "ema_vs_random_walk": -75.95438701795797,
+    "bs_vs_random_walk": -140.99388126366142
+  }
+}

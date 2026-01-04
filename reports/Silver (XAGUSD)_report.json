@@ -1,0 +1,44 @@
+{
+  "symbol": "Silver (XAGUSD)",
+  "timestamp": "2026-01-04T18:50:54.281205",
+  "ema_strategy": {
+    "total_trades": 27,
+    "winning_trades": 2,
+    "losing_trades": 25,
+    "win_rate": 7.4074074074074066,
+    "avg_return_pct": 1.3697954292550587,
+    "avg_win_pct": 68.54817506868892,
+    "avg_loss_pct": -4.00447494189965,
+    "profit_factor": 0.9222166041502083,
+    "sharpe_ratio": 0.08438595848549622,
+    "max_drawdown_pct": 63.820976320774925,
+    "total_return_pct": -6.007022643497512,
+    "final_equity": 9399.297735650249
+  },
+  "random_walk_benchmark": {
+    "mean_return_pct": 251.5684959596113,
+    "std_return_pct": 178.8094931167497,
+    "median_final_equity": 31105.595259107606,
+    "p5_final_equity": 14282.192564047518,
+    "p95_final_equity": 68602.22083144357
+  },
+  "black_scholes_strategy": {
+    "total_trades": 20,
+    "winning_trades": 1,
+    "losing_trades": 19,
+    "win_rate": 5.0,
+    "avg_return_pct": -61.635251017455985,
+    "avg_win_pct": 68.29806080332258,
+    "avg_loss_pct": -68.47384637644433,
+    "profit_factor": 0.04569203179230619,
+    "sharpe_ratio": -2.5221750731521015,
+    "max_drawdown_pct": 0.1452388685365986,
+    "total_return_pct": -0.14115961372632227,
+    "final_equity": 9985.884038627368
+  },
+  "comparison": {
+    "ema_vs_bs_return": -5.86586302977119,
+    "ema_vs_random_walk": -257.57551860310883,
+    "bs_vs_random_walk": -251.70965557333764
+  }
+}
